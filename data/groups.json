@@ -1,5 +1,24 @@
 [
   {
+    "id": "devops-sre-incident-response-hub-forum-10",
+    "title": "r/Python Developer Community",
+    "platform": "Reddit",
+    "category": "Infrastructure as Code",
+    "memberCount": "120,000+ members",
+    "description": "Official forum for Terraform modules, Vault secret management, Nomad orchestration, and Consul networking.",
+    "joinUrl": "https://www.reddit.com/r/Python/",
+    "tags": [
+      "terraform",
+      "hashicorp",
+      "forum",
+      "iac"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2026-11-29"
+  },
+  {
     "id": "devops-sre-incident-response-hub-github-9",
     "title": "HashiCorp Discuss Community",
     "platform": "Forum",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-11-26"
   },
   {
@@ -549,24 +568,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "devops-sre-incident-response-hub-forum-10",
-    "title": "r/Python Developer Community",
-    "platform": "Reddit",
-    "category": "Infrastructure as Code",
-    "memberCount": "120,000+ members",
-    "description": "Official forum for Terraform modules, Vault secret management, Nomad orchestration, and Consul networking.",
-    "joinUrl": "https://www.reddit.com/r/Python/",
-    "tags": [
-      "terraform",
-      "hashicorp",
-      "forum",
-      "iac"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "devops-sre-incident-response-hub-reddit-11",
