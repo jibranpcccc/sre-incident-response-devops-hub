@@ -4,10 +4,17 @@
     <title>DevOps SRE &amp; Incident Response Hub</title>
     <link>https://sre-incident-response-devops-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 06:05:37 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 07:24:16 GMT</lastBuildDate>
     <atom:link href="https://sre-incident-response-devops-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: Go Language Official Discord (Discord)</title>
+      <link>https://discord.gg/golang</link>
+      <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#devops-sre-incident-response-hub-reddit-22-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 07:24:16 GMT</pubDate>
+      <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: Community for Go programmers covering microservices, concurrency patterns, standard library best practices, and tooling.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/golang Backend Hub (Reddit)</title>
       <link>https://www.reddit.com/r/golang/</link>
       <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#devops-sre-incident-response-hub-telegram-21-2026-12-22</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#sre-incident-response-devops-hub-forum-20261006-1-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 07:22:38 GMT</pubDate>
-      <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#sre-incident-response-devops-hub-forum-20261006-1-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 06:27:51 GMT</pubDate>
       <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
