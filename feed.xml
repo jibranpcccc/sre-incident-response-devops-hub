@@ -4,10 +4,17 @@
     <title>DevOps SRE &amp; Incident Response Hub</title>
     <link>https://sre-incident-response-devops-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:42:16 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:55:42 GMT</lastBuildDate>
     <atom:link href="https://sre-incident-response-devops-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                                                        <item>
+                                                                                                                                                                                                                                                                                                                            <item>
+      <title>📅 Today's Fresh Pick: r/cpp High Performance Systems (Reddit)</title>
+      <link>https://www.reddit.com/r/cpp/</link>
+      <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#devops-sre-incident-response-hub-discord-25-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:55:42 GMT</pubDate>
+      <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: Active community for advanced TypeScript types, generics, compiler plugins, and framework integrations.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: TypeScript Community Discord (Discord)</title>
       <link>https://discord.gg/typescript</link>
       <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#devops-sre-incident-response-hub-reddit-24-2026-12-29</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#devops-sre-incident-response-hub-reddit-1-2026-11-18</guid>
       <pubDate>Wed, 18 Nov 2026 07:25:55 GMT</pubDate>
       <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: The center of DevOps culture, automation tooling, CI/CD pipelines, GitOps workflows, and infrastructure as code.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://sre-incident-response-devops-hub.netlify.app/#sre-incident-response-devops-hub-forum-20261006-1-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 06:04:51 GMT</pubDate>
-      <description>Newly verified community added to DevOps SRE &amp; Incident Response Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
 </rss>
