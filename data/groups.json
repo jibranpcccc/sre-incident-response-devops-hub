@@ -1,5 +1,24 @@
 [
   {
+    "id": "devops-sre-incident-response-hub-reddit-26",
+    "title": "r/webdev Builders Hub",
+    "platform": "Reddit",
+    "category": "Systems Programming",
+    "memberCount": "310,000+ members",
+    "description": "Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.",
+    "joinUrl": "https://www.reddit.com/r/webdev/",
+    "tags": [
+      "cpp",
+      "systems",
+      "performance",
+      "reddit"
+    ],
+    "verified": true,
+    "featured": true,
+    "isTodaysPick": true,
+    "lastUpdated": "2027-01-02"
+  },
+  {
     "id": "devops-sre-incident-response-hub-discord-25",
     "title": "r/cpp High Performance Systems",
     "platform": "Reddit",
@@ -15,7 +34,7 @@
     ],
     "verified": true,
     "featured": true,
-    "isTodaysPick": true,
+    "isTodaysPick": false,
     "lastUpdated": "2026-12-31"
   },
   {
@@ -853,24 +872,6 @@
     "featured": true,
     "isTodaysPick": false,
     "lastUpdated": "2026-09-13"
-  },
-  {
-    "id": "devops-sre-incident-response-hub-reddit-26",
-    "title": "r/webdev Builders Hub",
-    "platform": "Reddit",
-    "category": "Systems Programming",
-    "memberCount": "310,000+ members",
-    "description": "Discussions on modern C++ (C++17/20/23), memory models, template metaprogramming, and graphics pipelines.",
-    "joinUrl": "https://www.reddit.com/r/webdev/",
-    "tags": [
-      "cpp",
-      "systems",
-      "performance",
-      "reddit"
-    ],
-    "verified": true,
-    "featured": false,
-    "isTodaysPick": false
   },
   {
     "id": "devops-sre-incident-response-hub-reddit-27",
